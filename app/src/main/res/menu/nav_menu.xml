@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:id="@+id/G1">
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/nav_home_ic"/>
+
+        <item android:id="@+id/nav_profile"
+            android:title="Profile"
+            android:icon="@drawable/nav_profile_ic"/>
+
+    </group>
+
+    <group android:id="@+id/G2">
+
+        <item
+            android:id="@+id/nav_plans"
+            android:title="Workout Plans"
+            android:icon="@drawable/nav_workout_ic"/>
+
+        <item
+            android:id="@+id/nav_plansHistory"
+            android:title="Workout Plans History"
+            android:icon="@drawable/workout_history_ic"/>
+
+        <item
+            android:id="@+id/nav_tips"
+            android:title="Health Tips"
+            android:icon="@drawable/nav_healthtips_ic"/>
+
+        <item
+            android:id="@+id/nav_bmi"
+            android:title="BMI Calculator"
+            android:icon="@drawable/nav_bmi_ic"/>
+    </group>
+
+    <group android:id="@+id/G3">
+        <item android:id="@+id/nav_terms"
+            android:title="Terms &amp; Conditions"
+            android:icon="@drawable/nav_terms_ic"/>
+
+        <item android:id="@+id/nav_rateus"
+            android:title="Rate us"
+            android:icon="@drawable/nav_rateus_ic"/>
+    </group>
+
+</menu>

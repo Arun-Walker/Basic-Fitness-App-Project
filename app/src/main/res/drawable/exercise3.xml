@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="580dp" android:height="500dp" android:gravity="center">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#F2D3C3"
+                android:endColor="#3AEBE5"
+                android:angle="100"/>
+        </shape>
+    </item>
+
+    <item android:width="400dp" android:height="400dp" android:gravity="top" android:left="100dp">
+        <shape android:shape="oval">
+            <solid android:color="#E6C5AC"/>
+        </shape>
+    </item>
+
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/pushups"
+            />
+    </item>
+</layer-list>

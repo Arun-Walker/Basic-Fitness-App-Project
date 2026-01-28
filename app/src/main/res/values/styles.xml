@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RatingBarStyle" parent="Widget.AppCompat.RatingBar">
+        <item name="android:progressTint">@color/yellow</item>
+        <item name="android:secondaryProgressTint">@color/yellow</item>
+        <item name="android:progressBackgroundTint">@color/gray</item>
+    </style>
+</resources>

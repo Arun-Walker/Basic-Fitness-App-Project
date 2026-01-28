@@ -1,0 +1,77 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/home_screen_bg">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:layout_marginTop="70dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Health Tips"
+            android:textAlignment="center"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            android:textColor="#EF7070"/>
+
+        <TextView
+            android:id="@+id/textViewHealthTips"
+            android:layout_width="match_parent"
+            android:layout_height="202dp"
+            android:layout_marginTop="55dp"
+            android:padding="16dp"
+            android:text=" -- Stay Hydrated \n
+-- Prioritize Sleep \n
+-- Eat a Balanced Diet \n
+-- Exercise Regularly \n
+-- Manage Stress \n
+-- Maintain Good Posture \n
+-- Practice Mindfulness \n
+-- Limit Sugar Intake \n
+-- Avoid Smoking and Excessive Alcohol \n
+-- Get Regular Health Checkups \n"
+            android:textColor="#108E9D"
+            android:textSize="16sp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_margin="20dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="10dp">
+
+        <TextView
+            android:layout_width="234dp"
+            android:layout_height="38dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp"
+            android:text="Best Health Tip Videos"
+            android:paddingLeft="10dp"
+            android:textStyle="bold|italic"
+            android:textSize="18sp"
+            android:textColor="#545252"/>
+
+        <ListView
+            android:id="@+id/listViewYouTubeLinks"
+            android:layout_width="match_parent"
+            android:layout_height="196dp"
+            android:layout_marginTop="50dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:divider="@android:color/darker_gray"
+            android:dividerHeight="1dp" />
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

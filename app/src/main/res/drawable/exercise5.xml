@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="585dp" android:height="510dp" android:gravity="center">
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#F2D3C3"
+                android:endColor="#3AEBE5"
+                android:centerColor="#7CD6D9"
+                android:angle="100"/>
+        </shape>
+    </item>
+
+    <item android:width="400dp" android:height="400dp" android:gravity="top" android:left="100dp">
+        <shape android:shape="oval">
+            <solid android:color="#E6C5AC"/>
+        </shape>
+    </item>
+
+    <item android:gravity="center">
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/squat"
+            />
+    </item>
+</layer-list>
